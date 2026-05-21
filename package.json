@@ -1,0 +1,13 @@
+{
+  "name": "api-ticket",
+  "version": "1.0.0",
+  "description": "Api de Gerenciamnto de ticket",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "Davi Castro",
+  "license": "ISC"
+}
